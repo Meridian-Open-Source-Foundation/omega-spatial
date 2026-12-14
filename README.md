@@ -18,3 +18,20 @@ python OMEGA_SPATIAL.py --live                        # system audio (loopback)
 
 - 실시간 모드는 PC의 오디오 장치·드라이버에 따라 소리가 안 나거나 끊기거나 왜곡될 수 있습니다.
 - 낮은 볼륨에서 시작하십시오. 처리 오류로 큰 소리나 거친 소리가 날 수 있습니다.
+
+## Status / 상태
+
+- Not actively maintained. Issues and pull requests may not be answered.
+- Code was written with the help of AI tools. Tested only on a limited set of PCs.
+- Read the source before running, and use at your own risk.
+
+- 적극적으로 유지보수하지 않습니다. 이슈·PR에 응답하지 않을 수 있습니다.
+- 코드는 AI 도구를 활용해 작성했고, 일부 PC에서만 시험했습니다.
+- 실행 전 소스를 확인하고, 사용에 따른 책임은 사용자에게 있습니다.
+
+## License / 라이선스
+
+MIT — see [LICENSE](LICENSE). Provided "AS IS", without warranty of any kind.
+MIT 라이선스. 어떠한 보증 없이 "있는 그대로(AS IS)" 제공됩니다.
+
+Part of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation). Originally published in [sjw0328/archive](https://github.com/sjw0328/archive).
